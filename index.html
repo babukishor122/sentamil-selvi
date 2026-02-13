@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hand Brightness Control</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Brightness Control with Hand Detection</h1>
+
+<div class="buttons">
+    <button onclick="startCamera()">Start Camera</button>
+    <button onclick="stopCamera()">Stop Camera</button>
+    <button onclick="toggleFullScreen()">Full Screen</button>
+</div>
+
+<div class="container">
+    <video id="video" autoplay playsinline></video>
+    <canvas id="canvas"></canvas>
+    <div id="brightnessText">Brightness: 100%</div>
+</div>
+
+<!-- MediaPipe Libraries -->
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js"></script>
+
+<script src="script.js"></script>
+</body>
+</html>
